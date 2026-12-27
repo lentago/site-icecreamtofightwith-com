@@ -9,7 +9,7 @@
 
 # nginx 1.31.8 — comment must stay on its own line: '#' mid-line is not a
 # comment in a Dockerfile, and an inline tag note makes FROM unparsable.
-FROM nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+FROM nginx@sha256:d7651a0bea498cc758e97b83fd83bfd43971169f4a5ef8009ccda1cec48813e7
 
 # Copy the nginx config (port 8080, /health endpoint, clean URLs, security headers)
 COPY nginx.conf /etc/nginx/conf.d/default.conf
